@@ -1,0 +1,12 @@
+{
+  "cssTheme": "Shimmering Focus",
+  "theme": "obsidian",
+  "accentColor": "#026e2c",
+  "baseFontSize": 20,
+  "baseFontSizeAction": true,
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "mermaid_scale"
+  ],
+  "showRibbon": true
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студентске праксе</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <strong>Студентске праксе</strong>
+      <div>
+        <a href="#ponude">Понуде</a>
+        <a href="#prijave">Моје пријаве</a>
+        <a href="#profil">Профил</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Факултетска платформа</p>
+      <h1>Пронађи праксу, пројекат или први посао</h1>
+      <p>Прегледај отворене понуде компанија, филтрирај их по технологијама и пошаљи пријаву директно са странице.</p>
+      <a class="primary-link" href="#ponude">Погледај понуде</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="profil" class="panel profile-panel">
+      <div>
+        <p class="section-label">Мој профил</p>
+        <h2>Идентификација студента</h2>
+        <p>Пошто ова верзија нема пријаву корисника, унеси свој ID корисника. ID се добија након креирања корисника кроз API или seed податке.</p>
+      </div>
+      <form id="studentIdentityForm" class="inline-form">
+        <label>
+          ID студента
+          <input id="studentIdInput" name="studentId" placeholder="Нпр. 65f..." required>
+        </label>
+        <button>Сачувај ID</button>
+      </form>
+      <p id="studentStatus" class="muted">ID студента није сачуван.</p>
+    </section>
+
+    <section id="ponude" class="section-heading">
+      <p class="section-label">Каталог</p>
+      <h2>Отворене понуде</h2>
+      <p>Филтрирај понуде и отвори детаље да пошаљеш пријаву.</p>
+    </section>
+
+    <section class="panel filters">
+      <form id="filterForm">
+        <label>
+          Тип
+          <select name="tip">
+            <option value="">Све</option>
+            <option value="praksa">Пракса</option>
+            <option value="projekat">Пројекат</option>
+            <option value="posao">Посао</option>
+          </select>
+        </label>
+        <label>
+          Вештина
+          <input name="vestina" placeholder="Node.js, MongoDB...">
+        </label>
+        <label>
+          Рад на даљину
+          <select name="radNaDaljinu">
+            <option value="">Све</option>
+            <option value="true">Да</option>
+            <option value="false">Не</option>
+          </select>
+        </label>
+        <button>Примени филтер</button>
+      </form>
+    </section>
+
+    <section id="offersList" class="cards" aria-live="polite"></section>
+
+    <section class="layout">
+      <article id="detailsPanel" class="panel details-panel">
+        <p class="section-label">Детаљи</p>
+        <h2>Изабери понуду</h2>
+        <p class="muted">Кликни на понуду из каталога да видиш детаље и форму за пријаву.</p>
+      </article>
+
+      <article id="prijave" class="panel">
+        <div class="panel-title-row">
+          <div>
+            <p class="section-label">Праћење</p>
+            <h2>Моје пријаве</h2>
+          </div>
+          <button id="loadMyApplicationsBtn" class="secondary">Освежи</button>
+        </div>
+        <div id="applicationsList" class="stack muted">Унеси ID студента и кликни „Освежи”.</div>
+      </article>
+    </section>
+
+    <section class="panel report-panel">
+      <div>
+        <p class="section-label">Завршетак праксе</p>
+        <h2>Пошаљи извештај</h2>
+        <p>Извештај је могуће креирати само за пријаву са статусом <code>prihvacena</code>.</p>
+      </div>
+      <form id="reportForm" class="report-form">
+        <input name="prijava" placeholder="ID прихваћене пријаве" required>
+        <input name="ocena" type="number" min="1" max="5" value="5" required>
+        <textarea name="komentar" placeholder="Кратак коментар о пракси" required></textarea>
+        <input name="nauceneTehnologije" placeholder="Научене технологије, нпр. Express.js,MongoDB">
+        <button>Пошаљи извештај</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

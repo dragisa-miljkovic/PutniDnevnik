@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en" data-darkreader-mode="dynamic" data-darkreader-scheme="dark"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><style class="darkreader darkreader--fallback" media="screen"></style><style class="darkreader darkreader--user-agent" media="screen">@layer {
+html {
+    background-color: var(--darkreader-background-ffffff, #181a1b) !important;
+}
+html {
+    color-scheme: dark !important;
+}
+iframe {
+    color-scheme: dark !important;
+}
+html, body {
+    background-color: var(--darkreader-background-ffffff, #181a1b);
+}
+html, body {
+    border-color: var(--darkreader-border-4c4c4c, #736b5e);
+    color: var(--darkreader-text-000000, #e8e6e3);
+}
+a {
+    color: var(--darkreader-text-0040ff, #3391ff);
+}
+table {
+    border-color: var(--darkreader-border-808080, #545b5e);
+}
+mark {
+    color: var(--darkreader-text-000000, #e8e6e3);
+}
+::placeholder {
+    color: var(--darkreader-text-a9a9a9, #b2aba1);
+}
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    background-color: var(--darkreader-background-faffbd, #404400) !important;
+    color: var(--darkreader-text-000000, #e8e6e3) !important;
+}
+::selection {
+    background-color: var(--darkreader-background-0060d4, #004daa) !important;
+    color: var(--darkreader-text-ffffff, #e8e6e3) !important;
+}
+::-moz-selection {
+    background-color: var(--darkreader-background-0060d4, #004daa) !important;
+    color: var(--darkreader-text-ffffff, #e8e6e3) !important;
+}
+}</style><style class="darkreader darkreader--text" media="screen"></style><style class="darkreader darkreader--invert" media="screen">.jfk-bubble.gtx-bubble, .captcheck_answer_label > input + img, span#closed_text > img[src^="https://www.gstatic.com/images/branding/googlelogo"], span[data-href^="https://www.hcaptcha.com/"] > #icon, img.Wirisformula, a[data-testid="headerMediumLogo"]>svg, .d2l-navigation-link-image-container, .d2l-iframe-loading-container, div.mc-ip-hide[style*="background: rgb(255, 255, 255) !important"], [style*="color: rgb(0, 0, 1) !important;"] {
+    filter: invert(100%) hue-rotate(180deg) contrast(90%) !important;
+}</style><style class="darkreader darkreader--inline" media="screen">[data-darkreader-inline-bgcolor] {
+  background-color: var(--darkreader-inline-bgcolor) !important;
+}
+[data-darkreader-inline-bgimage] {
+  background-image: var(--darkreader-inline-bgimage) !important;
+}
+[data-darkreader-inline-border] {
+  border-color: var(--darkreader-inline-border) !important;
+}
+[data-darkreader-inline-border-bottom] {
+  border-bottom-color: var(--darkreader-inline-border-bottom) !important;
+}
+[data-darkreader-inline-border-left] {
+  border-left-color: var(--darkreader-inline-border-left) !important;
+}
+[data-darkreader-inline-border-right] {
+  border-right-color: var(--darkreader-inline-border-right) !important;
+}
+[data-darkreader-inline-border-top] {
+  border-top-color: var(--darkreader-inline-border-top) !important;
+}
+[data-darkreader-inline-boxshadow] {
+  box-shadow: var(--darkreader-inline-boxshadow) !important;
+}
+[data-darkreader-inline-color] {
+  color: var(--darkreader-inline-color) !important;
+}
+[data-darkreader-inline-fill] {
+  fill: var(--darkreader-inline-fill) !important;
+}
+[data-darkreader-inline-stroke] {
+  stroke: var(--darkreader-inline-stroke) !important;
+}
+[data-darkreader-inline-outline] {
+  outline-color: var(--darkreader-inline-outline) !important;
+}
+[data-darkreader-inline-stopcolor] {
+  stop-color: var(--darkreader-inline-stopcolor) !important;
+}
+[data-darkreader-inline-bg] {
+  background: var(--darkreader-inline-bg) !important;
+}
+[data-darkreader-inline-border-short] {
+  border: var(--darkreader-inline-border-short) !important;
+}
+[data-darkreader-inline-border-bottom-short] {
+  border-bottom: var(--darkreader-inline-border-bottom-short) !important;
+}
+[data-darkreader-inline-border-left-short] {
+  border-left: var(--darkreader-inline-border-left-short) !important;
+}
+[data-darkreader-inline-border-right-short] {
+  border-right: var(--darkreader-inline-border-right-short) !important;
+}
+[data-darkreader-inline-border-top-short] {
+  border-top: var(--darkreader-inline-border-top-short) !important;
+}
+[data-darkreader-inline-invert] {
+    filter: invert(100%) hue-rotate(180deg);
+}</style><style class="darkreader darkreader--variables" media="screen">:root {
+   --darkreader-neutral-background: var(--darkreader-background-ffffff, #181a1b);
+   --darkreader-neutral-text: var(--darkreader-text-000000, #e8e6e3);
+   --darkreader-selection-background: var(--darkreader-background-0060d4, #004daa);
+   --darkreader-selection-text: var(--darkreader-text-ffffff, #e8e6e3);
+}</style><style class="darkreader darkreader--root-vars" media="screen"></style>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Assignment 01</title>
+    <link rel="stylesheet" href="Android%20Assignment%2001_files/styles.css"><style class="darkreader darkreader--sync" media="screen"></style>
+    <link rel="shortcut icon" href="https://mad1.pages.mi.hdm-stuttgart.de/master/img/favicon.ico" type="image/x-icon">
+    <script src="Android%20Assignment%2001_files/slides.js"></script><meta name="darkreader" content="95fd3c8aa99a4d6189d2e0838fecc7d5"><style class="darkreader darkreader--override" media="screen">.vimvixen-hint {
+    background-color: var(--darkreader-background-ffd76e, #684b00) !important;
+    border-color: var(--darkreader-background-c59d00, #9e7e00) !important;
+    color: var(--darkreader-text-302505, #d7d4cf) !important;
+}
+#vimvixen-console-frame {
+    color-scheme: light !important;
+}
+::placeholder {
+    opacity: 0.5 !important;
+}
+#edge-translate-panel-body,
+.MuiTypography-body1,
+.nfe-quote-text {
+    color: var(--darkreader-neutral-text) !important;
+}
+gr-main-header {
+    background-color: var(--darkreader-background-add8e6, #1b4958) !important;
+}
+.tou-z65h9k,
+.tou-mignzq,
+.tou-1b6i2ox,
+.tou-lnqlqk {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.tou-75mvi {
+    background-color: var(--darkreader-background-cfecf5, #0f3a47) !important;
+}
+.tou-ta9e87,
+.tou-1w3fhi0,
+.tou-1b8t2us,
+.tou-py7lfi,
+.tou-1lpmd9d,
+.tou-1frrtv8,
+.tou-17ezmgn {
+    background-color: var(--darkreader-background-f5f5f5, #1e2021) !important;
+}
+.tou-uknfeu {
+    background-color: var(--darkreader-background-faedda, #432c09) !important;
+}
+.tou-6i3zyv {
+    background-color: var(--darkreader-background-85c3d8, #245d70) !important;
+}
+div.mermaid-viewer-control-panel .btn {
+    background-color: var(--darkreader-neutral-background);
+    fill: var(--darkreader-neutral-text);
+}
+svg g rect.er {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.entityBox {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.attributeBoxOdd {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.attributeBoxEven {
+    fill: var(--darkreader-selection-background);
+    fill-opacity: 0.8 !important;
+}
+svg rect.er.relationshipLabelBox {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g g.nodes rect,
+svg g g.nodes polygon {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.task {
+    fill: var(--darkreader-selection-background) !important;
+}
+svg line.messageLine0,
+svg line.messageLine1 {
+    stroke: var(--darkreader-neutral-text) !important;
+}
+div.mermaid .actor {
+    fill: var(--darkreader-neutral-background) !important;
+}
+mitid-authenticators-code-app > .code-app-container {
+    background-color: white !important;
+    padding-top: 1rem;
+}
+iframe#unpaywall[src$="unpaywall.html"] {
+    color-scheme: light !important;
+}
+select {
+    --darkreader-bg--form-control-background-color: rgba(22, 22, 22, 0) !important;
+}
+body#tumblr {
+    --darkreader-bg--secondary-accent: 31, 32, 34 !important;
+    --darkreader-bg--white: 23, 23, 23 !important;
+    --darkreader-text--black: 228, 224, 218 !important;
+}
+:host {
+    --d2l-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-button-icon-background-color-hover: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-color-ferrite: var(--darkreader-neutral-text) !important;
+    --d2l-color-sylvite: var(--darkreader-bg--d2l-color-sylvite) !important;
+    --d2l-dropdown-background-color: var(--darkreader-neutral-background) !important;
+    --d2l-dropdown-border-color: var(--darkreader-border--d2l-color-mica) !important;
+    --d2l-input-backgroud-color: var(--darkreader-neutral-background) !important;
+    --d2l-menu-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-tooltip-background-color: var(--darkreader-neutral-background) !important;
+    --d2l-tooltip-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+:host([_floating]) .d2l-floating-buttons-container {
+    background-color: var(--darkreader-neutral-background) !important;
+    border-top-color: var(--darkreader-border--d2l-color-mica) !important;
+    opacity: 0.88 !important;
+}
+d2l-card {
+    background: var(--darkreader-neutral-background) !important;
+    border-color: var(--darkreader-border--d2l-color-gypsum) !important;
+}
+d2l-dropdown-content > div,
+d2l-menu-item {
+    background-color: var(--darkreader-neutral-background) !important;
+    border-radius: 10px !important;
+}
+d2l-empty-state-simple {
+    border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-button-filter > ul > li > a.vui-button {
+    border-color: var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-label-text:has(.d2l-button-subtle-content):hover,
+.d2l-label-text:has(.d2l-button-subtle-content):focus,
+.d2l-label-text:has(.d2l-button-subtle-content):active {
+    background-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-navigation-centerer {
+    color: inherit !important;
+}
+.d2l-tabs-layout {
+    border-color: var(--darkreader-border--d2l-color-gypsum) !important;
+}
+.d2l-input,
+.d2l-calendar-date,
+.d2l-htmleditor-container {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.d2l-collapsible-panel {
+    border: 1px solid var(--darkreader-border--d2l-color-mica) !important;
+    border-radius: 0.4rem !important;
+}
+.d2l-collapsible-panel-divider {
+    border-bottom: 1px solid var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-w2d-flex {
+    border-bottom: 2px solid var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-collapsible-panel scrolled,
+.d2l-collapsible-panel-header,
+.d2l-w2d-collection-fixed {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.d2l-loading-spinner-bg {
+    fill: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-loading-spinner-bg-stroke {
+    stroke: var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-loading-spinner-wrapper svg path,
+.d2l-loading-spinner-wrapper svg circle {
+    fill: var(--darkreader-neutral-background) !important;
+}
+.d2l-twopanelselector-side.d2l-twopanelselector-side-sep {
+    background: var(--darkreader-bg--d2l-color-mica) !important;
+}
+.d2l-le-TreeAccordionItem-anchor::before {
+    background: var(--darkreader-bg--d2l-color-corundum) !important;
+}
+table[class|="moz-header"] {
+    background: none;
+}
+*[style*="color: rgba(0,0,0,"],
+*[style*="color: rgba(0, 0, 0,"],
+*[style*="color:#000"],
+*[style*="color:black"],
+*[style*="color:#282828"],
+*[style*="color:#444"] {
+    color: var(--darkreader-neutral-text) !important;
+}
+*[style*="background:#fff"],
+*[style*="background-color:#fff"] {
+    background: var(--darkreader-neutral-background) !important;
+}
+*[bgcolor="#F5F5F5"],
+*[style*="background-color: #F5F5F5"] {
+    background: var(--darkreader-background-f5f5f5, #1e2021) !important;
+}
+body[style*="background: rgb(255, 255, 255) !important"] *:not(a),
+.body[style*="background-color: rgb(254, 254, 254) !important"] *:not(a) {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+div[style*="www.gstatic.com/android/"] {
+    background: none !important;
+}
+*[style*="background:#f9f9f9"] {
+    background: var(--darkreader-background-f9f9f9, #1b1e1f) !important;
+}
+body.mediawiki.skin-vector #mw-page-base {
+    background-image: none !important;
+}
+embed[type="application/pdf"] { filter: invert(100%) contrast(90%); }</style>
+  </head>
+  <body>
+    <div class="backdrop noprint" onclick="closeMenu()">
+      <nav class="menu" aria-label="Main menu and table of contents">
+        <div class="menu-header">
+          <a href="https://mad1.pages.mi.hdm-stuttgart.de/index.html">Android Development</a>
+          <a href="#">Android Assignment 01</a>
+        </div>
+        <div class="menu-content"><ul><li><a href="#tasks">
+      <span>1 Tasks</span><span class="slide-number">2</span>
+    </a></li></ul><li><a href="#1-create-a-new-android-project-in-android-studio">
+      <span> 1. Create a new Android Project in Android Studio</span><span class="slide-number">3</span>
+    </a></li><ul><li><a href="#project-configuration">
+      <span>0.1 Project configuration</span><span class="slide-number">4</span>
+    </a></li><li><a href="#minimum-sdk">
+      <span>0.2 Minimum SDK</span><span class="slide-number">4</span>
+    </a></li></ul><li><a href="#2-create-an-avd">
+      <span> 2. Create an AVD</span><span class="slide-number">5</span>
+    </a></li><ul><li><a href="#create-new-virtual-device">
+      <span>0.1 Create new virtual device</span><span class="slide-number">5</span>
+    </a></li><li><a href="#choose-device-template">
+      <span>0.2 Choose device template</span><span class="slide-number">5</span>
+    </a></li><li><a href="#choose-android-version">
+      <span>0.3 Choose Android Version</span><span class="slide-number">5</span>
+    </a></li><li><a href="#confirm-setup">
+      <span>0.4 Confirm Setup</span><span class="slide-number">5</span>
+    </a></li><li><a href="#run-emulator">
+      <span>0.5 Run Emulator</span><span class="slide-number">5</span>
+    </a></li><li><a href="#hint">
+      <span>0.6 Hint</span><span class="slide-number">5</span>
+    </a></li></ul><li><a href="#3-create-an-ui-with-a-text-and-a-button">
+      <span> 3. Create an UI with a Text and a Button</span><span class="slide-number">6</span>
+    </a></li><ul><li><a href="#checklist">
+      <span>0.1 Checklist</span><span class="slide-number">6</span>
+    </a></li></ul><li><a href="#4-run-ui-test">
+      <span> 4. Run UI Test</span><span class="slide-number">7</span>
+    </a></li><ul><li><a href="#hint-2">
+      <span>0.1 Hint</span><span class="slide-number">7</span>
+    </a></li></ul></div>
+        <div class="menu-footer">
+          <span>10.05.2026</span>
+          <button class="light-only" onclick="toggleDarkMode()">
+            Dark Mode
+          </button>
+          <button class="dark-only" onclick="toggleDarkMode()">
+            Light Mode
+          </button>
+        </div>
+      </nav>
+    </div>
+    <header class="header">
+      <div class="header-left">
+        <a onclick="toggleMenu()" class="noprint">
+          <img src="Android%20Assignment%2001_files/menu.svg" alt="Open menu with table of contents">
+          <span>Android Assignment 01</span>
+        </a>
+      </div>
+      <img class="light-only logo" src="Android%20Assignment%2001_files/hdm.svg" alt="Logo of Stuttgart Media University for light theme">
+      <img class="dark-only logo" src="Android%20Assignment%2001_files/hdm-dark.svg" alt="Logo of Stuttgart Media University for dark theme">
+    </header>
+    <div class="scroll-container"><section id="slide-0" class="slide title-slide">
+  <div class="content">
+    <img class="light-only" src="Android%20Assignment%2001_files/hdm.svg" alt="Logo of Stuttgart Media University for light theme" height="100px">
+    <img class="dark-only" src="Android%20Assignment%2001_files/hdm-dark.svg" alt="Logo of Stuttgart Media University for dark theme" height="100px">
+  </div>
+  <div class="content">
+    <a class="lecture-title" href="https://mad1.pages.mi.hdm-stuttgart.de/index.html">Android Development</a>
+     <h1 id="android-assignment-01">Android Assignment 01</h1>
+<h2 id="introduction-to-android-studio-and-write-first-app">Introduction to Android Studio and write first app</h2>
+
+  </div>
+  <div class="content">
+    <span class="university">Stuttgart Media University</span>
+  </div>
+  <div class="footer">
+    <span></span>
+    <span>10.05.2026</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-1">
+  <div class="content"><p>Please conduct the following tasks alone. For 
+implementation details you can refer to the lecture slides or the 
+Android developer website. Please do not hesitate to ask me or the tutor
+ if you have any questions. Under „Tip“ you can find some hints for the 
+task. The „Checklist“ specifies what should happen when your 
+implementation is correct.</p>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>1 / 7</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-2">
+  <div class="content"><h2 id="tasks">1 Tasks</h2><ol>
+<li>Create a new Android Project in Android Studio</li>
+<li>Create an AVD</li>
+<li>Create an UI with a Text and a Button</li>
+<li>Debug your app</li>
+</ol>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>2 / 7</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-3">
+  <div class="content"><h1 id="1-create-a-new-android-project-in-android-studio"> 1. Create a new Android Project in Android Studio</h1><p>Start
+ Android Studio on MacOS, Linux or Windows and use the wizard to create a
+ new Android project. Follow the wizard instructions and fill in the 
+following information:</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/android-studio-start-new-project_01.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+<p>For your first app choose the „Empty Activity“, as you do not need the features included with the other activity templates.</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/android-studio-start-new-project_02.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>3 / 7</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-4">
+  <div class="content"><h3 id="project-configuration">0.1 Project configuration</h3><p>Fill out the fields as followed</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/android-studio-start-new-project_03.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+<div class="code-wrapper">
+  <input type="image" src="Android%20Assignment%2001_files/copy.svg" class="copy noprint" onclick="copyCodeToClipboard('code-snippet-1')" alt="Copy code example to clipboard">
+  <pre><code id="code-snippet-1">Name: MovieTracker</code></pre>
+</div>
+<p>This is also the Application Name appearing in the App list on the device later on.</p>
+<div class="code-wrapper">
+  <input type="image" src="Android%20Assignment%2001_files/copy.svg" class="copy noprint" onclick="copyCodeToClipboard('code-snippet-2')" alt="Copy code example to clipboard">
+  <pre><code id="code-snippet-2">Package name: de.hdmstuttgart.movietracker</code></pre>
+</div>
+<p>This will be used to generate the package namespace (following the 
+same rules as for packages in the Java programming language) that you 
+want all your source code to reside under. This also sets the package 
+name under which the stub Activity will be generated. Your package name 
+must be unique across all packages installed on the Android system; for 
+this reason, it’s important to use a standard domain-style package for 
+your applications. The example above uses the „de.hdmstuttgart” 
+namespace ― when you develop your own applications, you should use a 
+namespace that’s appropriate to your organization or entity. This is the
+ reason why in the Android Studio Wizard you can only change the company
+ domain and the package name is generated.</p>
+<div class="code-wrapper">
+  <input type="image" src="Android%20Assignment%2001_files/copy.svg" class="copy noprint" onclick="copyCodeToClipboard('code-snippet-3')" alt="Copy code example to clipboard">
+  <pre><code id="code-snippet-3">Build configuration language: Kotlin DSL [Recommended]</code></pre>
+</div>
+<h3 id="minimum-sdk">0.2 Minimum SDK</h3><p>This value specifies the 
+minimum API Level required by your application. It is a number referring
+ to a version of the Android firmware the user needs to run your 
+application. If you choose the latest version your app will only run on 
+devices with the latest version which usually are not too many. For this
+ and the following assignments please select „API 26: Android 8.0 
+(Oreo)“.</p>
+<p>After clicking on “Finish” your app project will be generated.</p>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>4 / 7</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-5">
+  <div class="content"><h1 id="2-create-an-avd"> 2. Create an AVD</h1><p>Use
+ the Android Virtual Device (AVD) Manager in Android Studio to create a 
+virtual Device with the latest available Android Version.</p>
+<h3 id="create-new-virtual-device">0.1 Create new virtual device</h3><p>You can find the AVD Manager in the right toolbar at the top in Android Studio.</p>
+<p>You should see a empty screen with a "Add a new device..." button. Click this button</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/avd_1.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+<h3 id="choose-device-template">0.2 Choose device template</h3><p>For our assignments, we will use the Pixel 6 template.</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/avd_3.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+<h3 id="choose-android-version">0.3 Choose Android Version</h3><p>For 
+our assignments, we will use the Android UpsideDownCake / 34
+Eventually you have to download Android R and confirm installation 
+before being able to select it. This will take around 1.2 GB of space on
+ your hard drive.</p>
+<p>Click the next button
+</p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/avd_4.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+<h3 id="confirm-setup">0.4 Confirm Setup</h3><p>Click the finish button and</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/avd_5.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+<h3 id="run-emulator">0.5 Run Emulator</h3><p>After finish, you should see the setup device in your list. Click the start button to start the emulator.</p>
+<h3 id="hint">0.6 Hint</h3><p>You can setup multiple devices with 
+different templates run several emulators at the same time. This will 
+take some ressources of your host computer</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/avd_6.png" alt="center 60%" width="60%">
+</p>
+<p></p>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>5 / 7</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-6">
+  <div class="content"><h1 id="3-create-an-ui-with-a-text-and-a-button"> 3. Create an UI with a Text and a Button</h1><p>Edit your <code>MainActivity</code> class and add a new <code>@Composable</code> containing a <code>Column</code> which has a <code>Text</code> and a <code>Button</code>. Please mind to add <code>Modifier.testTag("button")</code> to the <code>Button</code>. This is needed for the UI test later.</p>
+<p>The UI should then look like in the following screen capture:
+</p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/emulator_1.png" alt="center 25%" width="25%">
+</p>
+<p></p>
+<p>Modify the <code>onClick</code> action of the <code>Button</code>.
+When the button is clicked the text in the Text should change to 
+„Clicked X times“. Where X is the number of times the Button was 
+touched. </p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/emulator_2.png" alt="center 25%" width="25%">
+</p>
+<p></p>
+<p>When click counter reaches 5 clicks, a new activity should open. It shows a <code>Text</code> with the count of the clicks "Clicks: 5" from main activity.</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/emulator_3.png" alt="center 25%" width="25%">
+</p>
+<p></p>
+<h3 id="checklist">0.1 Checklist</h3><ul>
+<li>When the button is touched, the text changes correspondingly.</li>
+<li>When user clicked 5 times on button, open a new activity and show the value of the counting variable.</li>
+</ul>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>6 / 7</span>
+  </div>
+</section>
+
+<section class="slide" id="slide-7">
+  <div class="content"><h1 id="4-run-ui-test"> 4. Run UI Test</h1><p>In order to ensure you set up all requirements correctly, run this Android Espresso UI test on your project.
+Therefore, check if the correct Gradle dependencies are set in your app modules build.gradle</p>
+<p>Module <code>build.gradle.kts</code>:</p>
+<div class="code-wrapper">
+  <input type="image" src="Android%20Assignment%2001_files/copy.svg" class="copy noprint" onclick="copyCodeToClipboard('code-snippet-4')" alt="Copy code example to clipboard">
+  <pre><code id="code-snippet-4">androidTestImplementation(libs.androidx.espresso.core)
+androidTestImplementation(libs.androidx.junit)</code></pre>
+</div>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/espresso_1.png" alt="center 80%" width="80%">
+</p>
+<p></p>
+<p>Copy this class to your project folder "app/src/androidTest/java/de/hdmstuttgart/movietracker"
+And name the class accordingly "Assignment1Test.kt"</p>
+<h3 id="hint-2">0.1 Hint</h3><p>Check out the official <a href="https://developer.android.com/develop/ui/compose/testing/testing-cheatsheet">Android UI testing cheat sheet</a></p>
+<div class="code-wrapper">
+  <input type="image" src="Android%20Assignment%2001_files/copy.svg" class="copy noprint" onclick="copyCodeToClipboard('code-snippet-5')" alt="Copy code example to clipboard">
+  <pre><code id="code-snippet-5"><span class="hljs-keyword">package</span> de.hdmstuttgart.movietracker
+
+<span class="hljs-keyword">import</span> androidx.compose.ui.test.assertIsDisplayed
+<span class="hljs-keyword">import</span> androidx.compose.ui.test.junit4.createAndroidComposeRule
+<span class="hljs-keyword">import</span> androidx.compose.ui.test.onNodeWithTag
+<span class="hljs-keyword">import</span> androidx.compose.ui.test.onNodeWithText
+<span class="hljs-keyword">import</span> androidx.compose.ui.test.performClick
+<span class="hljs-keyword">import</span> org.junit.Rule
+<span class="hljs-keyword">import</span> org.junit.Test
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Assignment1Test</span> </span>{
+
+    <span class="hljs-meta">@get:Rule</span>
+    <span class="hljs-keyword">val</span> composeTestRule = createAndroidComposeRule&lt;MainActivity&gt;()
+
+    <span class="hljs-meta">@Test</span>
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">myTest</span><span class="hljs-params">()</span></span> {
+        composeTestRule.onNodeWithTag(<span class="hljs-string">"button"</span>).assertIsDisplayed()
+        composeTestRule.onNodeWithTag(<span class="hljs-string">"button"</span>).performClick()
+        composeTestRule.onNodeWithTag(<span class="hljs-string">"button"</span>).performClick()
+        composeTestRule.onNodeWithTag(<span class="hljs-string">"button"</span>).performClick()
+        composeTestRule.onNodeWithTag(<span class="hljs-string">"button"</span>).performClick()
+        composeTestRule.onNodeWithText(<span class="hljs-string">"Clicked 4 times"</span>).assertIsDisplayed()
+        composeTestRule.onNodeWithTag(<span class="hljs-string">"button"</span>).performClick()
+        composeTestRule.onNodeWithText(<span class="hljs-string">"Clicks: 5"</span>).assertIsDisplayed()
+    }
+}</code></pre>
+</div>
+<p>Click on the green double arrow next to <code>class Assignment1Test</code> in Android Studio and select "Run Assignment1Test"</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/espresso_2.png" alt="center 30%" width="30%">
+</p>
+<p></p>
+<p>A test run window at the bottom of Android Studio should appear and show you the test passed.</p>
+<p></p><p>
+  <img class="default center" src="Android%20Assignment%2001_files/espresso_3.png" alt="center 80%" width="80%">
+</p>
+<p></p>
+</div>
+  <div class="footer noprint">
+    <span></span>
+    <span>7 / 7</span>
+  </div>
+</section>
+</div>
+  
+
+</body></html>
